@@ -51,8 +51,6 @@ python main.py --delta 0.001 --output-dir outputs/delta-0.001
 python main.py --algorithm ftrl --seeds 42 --epsilon 2 --delta 0.001 --output-dir outputs/ftrl-42-epsilon-2-delta-0.001
 ```
 
-Use `--dmd-init` to change the initial dual price of PPOA-DMD, which defaults to 100. PPOA-FTRL always starts at 0.
-
 ## Code Structure
 
 | Path | Contents |
